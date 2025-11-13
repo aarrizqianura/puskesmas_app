@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>main</class>
+ <widget class="QMainWindow" name="main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QStackedWidget" name="stackedWidget">
+      <widget class="QWidget" name="page"/>
+      <widget class="QWidget" name="page_2"/>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuForm_Pendataan">
+    <property name="title">
+     <string>Form Pendataan</string>
+    </property>
+    <addaction name="actPegawai"/>
+    <addaction name="actJabatan"/>
+    <addaction name="actPasien"/>
+    <addaction name="actWilayah"/>
+    <addaction name="actPemeriksaanAwal"/>
+    <addaction name="actPemeriksaanLanjutan"/>
+   </widget>
+   <addaction name="menuForm_Pendataan"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actPegawai">
+   <property name="text">
+    <string>Data Pegawai</string>
+   </property>
+  </action>
+  <action name="actJabatan">
+   <property name="text">
+    <string>Data Jabatan</string>
+   </property>
+  </action>
+  <action name="actPasien">
+   <property name="text">
+    <string>Data Pasien</string>
+   </property>
+  </action>
+  <action name="actWilayah">
+   <property name="text">
+    <string>Data Wilayah</string>
+   </property>
+  </action>
+  <action name="actPemeriksaanAwal">
+   <property name="text">
+    <string>Pemeriksaan Awal</string>
+   </property>
+  </action>
+  <action name="actPemeriksaanLanjutan">
+   <property name="text">
+    <string>Pemeriksaan Lanjutan</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

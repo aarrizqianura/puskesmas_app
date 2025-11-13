@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>879</width>
+    <height>608</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="10" column="0">
+    <widget class="QLabel" name="label_12">
+     <property name="text">
+      <string>KTP Suami</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtAlamat"/>
+   </item>
+   <item row="9" column="0">
+    <widget class="QLabel" name="label_10">
+     <property name="text">
+      <string>KTP Ibu</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="1">
+    <widget class="QPushButton" name="btnUbah">
+     <property name="text">
+      <string>Ubah</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="label_8">
+     <property name="text">
+      <string>Jenis Kelamin Bayi</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="0" colspan="3">
+    <widget class="QTableWidget" name="tabelPasien">
+     <column>
+      <property name="text">
+       <string>ID_Pasien</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>ID_Wilayah</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>ID_Pegawai</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Nama_Ibu</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Nama_Suami</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Nama_Anak</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Alamat_Pasien</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Jenis_Kelamin_Bayi</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Berat_Badan_Lahir</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>KTP_Ibu</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>KTP_Suami</string>
+      </property>
+     </column>
+     <column>
+      <property name="text">
+       <string>Tanggal_Lahir</string>
+      </property>
+     </column>
+    </widget>
+   </item>
+   <item row="11" column="0">
+    <widget class="QLabel" name="label_13">
+     <property name="text">
+      <string>Tanggal Lahir</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbWilayah"/>
+   </item>
+   <item row="11" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtTglLahir"/>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_3">
+     <property name="text">
+      <string>Pegawai</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="label_7">
+     <property name="text">
+      <string>Alamat Pasien</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="label_5">
+     <property name="text">
+      <string>Nama Suami</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="label_2">
+     <property name="text">
+      <string>Wilayah</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0">
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>ID Pasien</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="label_6">
+     <property name="text">
+      <string>Nama Anak</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbPegawai"/>
+   </item>
+   <item row="0" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtID"/>
+   </item>
+   <item row="8" column="1" colspan="2">
+    <widget class="QSpinBox" name="spnBBL"/>
+   </item>
+   <item row="7" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbJK"/>
+   </item>
+   <item row="9" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKtpIbu"/>
+   </item>
+   <item row="10" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKtpSuami"/>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="label_4">
+     <property name="text">
+      <string>Nama Ibu</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtNamaIbu"/>
+   </item>
+   <item row="5" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtNamaAnak"/>
+   </item>
+   <item row="8" column="0">
+    <widget class="QLabel" name="label_9">
+     <property name="text">
+      <string>Berat Badan Lahir</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="0">
+    <widget class="QPushButton" name="btnSimpan">
+     <property name="text">
+      <string>Simpan</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="2">
+    <widget class="QPushButton" name="btnHapus">
+     <property name="text">
+      <string>Hapus</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtNamaSuami"/>
+   </item>
+   <item row="13" column="0" colspan="3">
+    <widget class="QLineEdit" name="txtCari"/>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>525</width>
+    <height>668</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="5" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtStatus"/>
+   </item>
+   <item row="6" column="1" colspan="2">
+    <widget class="QSpinBox" name="spnBB"/>
+   </item>
+   <item row="0" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtID"/>
+   </item>
+   <item row="1" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbPegawai"/>
+   </item>
+   <item row="21" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKetKB"/>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="label_5">
+     <property name="text">
+      <string>Penolong Persalinan</string>
+     </property>
+    </widget>
+   </item>
+   <item row="23" column="0">
+    <widget class="QPushButton" name="btnSimpan">
+     <property name="text">
+      <string>Simpan</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="label_6">
+     <property name="text">
+      <string>Status kelahiran</string>
+     </property>
+    </widget>
+   </item>
+   <item row="21" column="0">
+    <widget class="QLabel" name="label_13">
+     <property name="text">
+      <string>Keterangan KB</string>
+     </property>
+    </widget>
+   </item>
+   <item row="12" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtImunisasi"/>
+   </item>
+   <item row="13" column="0">
+    <widget class="QLabel" name="label_16">
+     <property name="text">
+      <string>Keterangan Meninggal</string>
+     </property>
+    </widget>
+   </item>
+   <item row="18" column="0">
+    <widget class="QLabel" name="label_12">
+     <property name="text">
+      <string>Keterangan Balita</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="label_2">
+     <property name="text">
+      <string>Pegawai Pemeriksa</string>
+     </property>
+    </widget>
+   </item>
+   <item row="23" column="1">
+    <widget class="QPushButton" name="btnUbah">
+     <property name="text">
+      <string>Ubah</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="label_4">
+     <property name="text">
+      <string>Kunjungan Ibu</string>
+     </property>
+    </widget>
+   </item>
+   <item row="11" column="0">
+    <widget class="QLabel" name="label_15">
+     <property name="text">
+      <string>Hasil Penimbangan Bayi</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbJK">
+     <property name="currentText">
+      <string/>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="label_8">
+     <property name="text">
+      <string>Jenis Kelamin bayi</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_3">
+     <property name="text">
+      <string>Pemeriksaan Awal</string>
+     </property>
+    </widget>
+   </item>
+   <item row="14" column="0">
+    <widget class="QLabel" name="label_11">
+     <property name="text">
+      <string>Keterangan Bayi</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0">
+    <widget class="QLabel" name="label">
+     <property name="text">
+      <string>ID Pemeriksaan Lanjutan</string>
+     </property>
+    </widget>
+   </item>
+   <item row="18" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKetBalita"/>
+   </item>
+   <item row="15" column="0">
+    <widget class="QLabel" name="label_17">
+     <property name="text">
+      <string>Status Pertumbuhan Balita</string>
+     </property>
+    </widget>
+   </item>
+   <item row="10" column="0">
+    <widget class="QLabel" name="label_10">
+     <property name="text">
+      <string>Keterangan Kehamilan</string>
+     </property>
+    </widget>
+   </item>
+   <item row="10" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKetKehamilan"/>
+   </item>
+   <item row="14" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKetBayi"/>
+   </item>
+   <item row="23" column="2">
+    <widget class="QPushButton" name="btnHapus">
+     <property name="text">
+      <string>Hapus</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="label_7">
+     <property name="text">
+      <string>Berat Badan Lahir</string>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="0">
+    <widget class="QLabel" name="label_14">
+     <property name="text">
+      <string>Kunjungan Nifas</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtKunjunganIbu"/>
+   </item>
+   <item row="4" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtPenolong"/>
+   </item>
+   <item row="12" column="0">
+    <widget class="QLabel" name="label_9">
+     <property name="text">
+      <string>Imunisasi Bayi</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1" colspan="2">
+    <widget class="QComboBox" name="cmbPAwal"/>
+   </item>
+   <item row="19" column="0">
+    <widget class="QLabel" name="label_18">
+     <property name="text">
+      <string>Kunjungan KB</string>
+     </property>
+    </widget>
+   </item>
+   <item row="19" column="1" colspan="2">
+    <widget class="QSpinBox" name="spnKunjunganKB"/>
+   </item>
+   <item row="15" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtPertumbuhan"/>
+   </item>
+   <item row="13" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtMeninggal"/>
+   </item>
+   <item row="11" column="1" colspan="2">
+    <widget class="QLineEdit" name="txtTimbang"/>
+   </item>
+   <item row="9" column="1" colspan="2">
+    <widget class="QDateEdit" name="dtNifas"/>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
