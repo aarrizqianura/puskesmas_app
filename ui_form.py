@@ -37,6 +37,8 @@ class Ui_main(object):
         self.actPemeriksaanAwal.setObjectName(u"actPemeriksaanAwal")
         self.actPemeriksaanLanjutan = QAction(main)
         self.actPemeriksaanLanjutan.setObjectName(u"actPemeriksaanLanjutan")
+        self.actionBayar = QAction(main)
+        self.actionBayar.setObjectName(u"actionBayar")
         self.centralwidget = QWidget(main)
         self.centralwidget.setObjectName(u"centralwidget")
         self.verticalLayout = QVBoxLayout(self.centralwidget)
@@ -68,8 +70,6 @@ class Ui_main(object):
         self.menuForm_Pendataan.addAction(self.actJabatan)
         self.menuForm_Pendataan.addAction(self.actPasien)
         self.menuForm_Pendataan.addAction(self.actWilayah)
-        self.menuForm_Pendataan.addAction(self.actPemeriksaanAwal)
-        self.menuForm_Pendataan.addAction(self.actPemeriksaanLanjutan)
 
         self.retranslateUi(main)
 
@@ -84,6 +84,7 @@ class Ui_main(object):
         self.actWilayah.setText(QCoreApplication.translate("main", u"Data Wilayah", None))
         self.actPemeriksaanAwal.setText(QCoreApplication.translate("main", u"Pemeriksaan Awal", None))
         self.actPemeriksaanLanjutan.setText(QCoreApplication.translate("main", u"Pemeriksaan Lanjutan", None))
+        self.actionBayar.setText(QCoreApplication.translate("main", u"Bayar", None))
         self.menuForm_Pendataan.setTitle(QCoreApplication.translate("main", u"Form Pendataan", None))
     # retranslateUi
 

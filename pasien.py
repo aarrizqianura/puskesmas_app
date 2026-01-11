@@ -71,30 +71,6 @@ class Pasien(QMainWindow):
         elif not self.formPasien.txtNamaIbu.text().strip():
             QMessageBox.information(None,"Informasi","Nama Ibu belum di isi")
             self.formPasien.txtNamaIbu.setFocus()
-        elif not self.formPasien.txtNamaSuami.text().strip():
-            QMessageBox.information(None,"Informasi","Nama Suami belum di isi")
-            self.formPasien.txtNamaSuami.setFocus()
-        elif not self.formPasien.txtNamaAnak.text().strip():
-            QMessageBox.information(None,"Informasi","Nama Anak belum di isi")
-            self.formPasien.txtNamaAnak.setFocus()
-        elif not self.formPasien.txtAlamat.text().strip():
-            QMessageBox.information(None,"Informasi","Alamat belum di isi")
-            self.formPasien.txtAlamat.setFocus()
-        elif not self.formPasien.cmbJK.currentText().strip():
-            QMessageBox.information(None,"Informasi","Jenis Kelamin belum di isi")
-            self.formPasien.cmbJK.setFocus()
-        elif not self.formPasien.spnBBL.value().strip():
-            QMessageBox.information(None,"Informasi","Berat Badan Lahir belum di isi")
-            self.formPasien.spnBBL.setFocus()
-        elif not self.formPasien.txtKtpIbu.text().strip():
-            QMessageBox.information(None,"Informasi","KTP Ibu belum di isi")
-            self.formPasien.txtKtpIbu.setFocus()
-        elif not self.formPasien.txtKtpSuami.text().strip():
-            QMessageBox.information(None,"Informasi","KTP Suami belum di isi")
-            self.formPasien.txtKtpSuami.setFocus()
-        elif not self.formPasien.txtTglLahir.text().strip():
-            QMessageBox.information(None,"Informasi","Tanggal Lahir belum di isi")
-            self.formPasien.txtTglLahir.setFocus()
         else:
             pesan = QMessageBox.information(None, "Informasi","Apakah Anda Yakin Menyimpan Data Ini?",
             QMessageBox.Yes | QMessageBox.No)
@@ -131,11 +107,13 @@ class Pasien(QMainWindow):
         tempKtpIbu = self.formPasien.txtKtpIbu.text()
         tempKtpSuami = self.formPasien.txtKtpSuami.text()
         tempTglLahir = self.formPasien.txtTglLahir.text()
-        self.crud.simpanPasien(tempID, tempWilayah, tempPegawai, tempAlamat, tempBBL, tempJK, tempKtpSuami, tempAnak, tempIbu, tempSuami, tempKtpIbu, tempTglLahir)
+        self.crud.ubahPasien(tempID, tempWilayah, tempPegawai, tempIbu, tempSuami, tempAnak, tempAlamat, tempJK,  tempBBL, tempKtpIbu, tempKtpSuami, tempTglLahir)
+        self.tampilData()
 
     def doHapusPasien(self):
         tempID = self.formPasien.txtID.text()
         self.crud.hapusPasien(tempID)
+        self.tampilData()
 
     def tampilData(self):
         """Fetches all patient data and populates the QTableWidget."""

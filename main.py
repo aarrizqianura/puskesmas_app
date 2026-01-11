@@ -7,8 +7,6 @@ from pegawai import Pegawai
 from jabatan import Jabatan
 from pasien import Pasien
 from wilayah import Wilayah
-from pemeriksaanAwal import PemeriksaanAwal
-from pemeriksaanLanjutan import PemeriksaanLanjutan
 
 class halamanUtama(QMainWindow):
     def __init__(self, parent=None):
@@ -26,8 +24,6 @@ class halamanUtama(QMainWindow):
         self.formutama.actJabatan.triggered.connect(self.bukajabatan)
         self.formutama.actPasien.triggered.connect(self.bukapasien)
         self.formutama.actWilayah.triggered.connect(self.bukawilayah)
-        self.formutama.actPemeriksaanAwal.triggered.connect(self.bukapemeriksaanawal)
-        self.formutama.actPemeriksaanLanjutan.triggered.connect(self.bukapemeriksaanlanjutan)
 
     def bukapegawai(self):
         self.formpegawai = Pegawai()
@@ -44,14 +40,6 @@ class halamanUtama(QMainWindow):
     def bukawilayah(self):
         self.formwilayah = Wilayah()
         self.formwilayah.show()
-
-    def bukapemeriksaanawal(self):
-        self.formpemeriksaanawal = PemeriksaanAwal()
-        self.formpemeriksaanawal.show()
-
-    def bukapemeriksaanlanjutan(self):
-        self.formpemeriksaanlanjutan = PemeriksaanLanjutan()
-        self.formpemeriksaanlanjutan.show()
 
 
 

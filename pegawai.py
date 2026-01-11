@@ -79,10 +79,12 @@ class Pegawai(QMainWindow):
         tempJabatan = self.formPegawai.cmbJabatan.currentText()
         tempPass = self.formPegawai.txtPassword.text()
         self.crud.ubahPegawai(tempID, tempNama, tempTelp, tempAlamat, tempJabatan, tempPass)
+        self.tampilData()
 
     def doHapusPegawai(self):
         tempID = self.formPegawai.txtID.text()
         self.crud.hapusPegawai(tempID)
+        self.tampilData()
 
     def tampilData(self):
         """Fetches all employee data and populates the QTableWidget."""

@@ -40,8 +40,6 @@
     <addaction name="actJabatan"/>
     <addaction name="actPasien"/>
     <addaction name="actWilayah"/>
-    <addaction name="actPemeriksaanAwal"/>
-    <addaction name="actPemeriksaanLanjutan"/>
    </widget>
    <addaction name="menuForm_Pendataan"/>
   </widget>
@@ -74,6 +72,11 @@
   <action name="actPemeriksaanLanjutan">
    <property name="text">
     <string>Pemeriksaan Lanjutan</string>
+   </property>
+  </action>
+  <action name="actionBayar">
+   <property name="text">
+    <string>Bayar</string>
    </property>
   </action>
  </widget>
